@@ -1,0 +1,7 @@
+Pregunta 7
+Respuesta:
+cd semana2
+nano preguntas-semana2.txt
+nano comando-semana2.txt
+nano reflexion-semana2.txt
+ls

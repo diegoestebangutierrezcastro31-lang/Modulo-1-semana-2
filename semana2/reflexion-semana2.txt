@@ -1,0 +1,18 @@
+Pregunta 9
+Respuesta: Yo pienso que es importante para un desarrollador
+ saber usar la terminal porque ayuda mucho a organizar los
+ archivos y las carpetas de un proyecto. Además, con la terminal
+ uno puede hacer las cosas más rápido sin tener que buscar todo
+ con el dedo o el mouse. También muchos programas de
+ programación usan comandos en la terminal, entonces es necesario
+ aprenderla. A veces sirve para encontrar errores o mover
+ archivos importantes sin complicarse tanto. Yo creo que también
+ ayuda a trabajar de una forma más ordenada y profesional.
+ Otra cosa es que algunos proyectos solo funcionan usando
+ comandos, por eso un desarrollador debe saber usarlos. La
+ terminal también permite crear archivos, abrir carpetas y
+ ejecutar programas fácilmente. Aunque al principio parece
+ difícil, después se vuelve más fácil con la práctica.
+ Por eso pienso que aprender a usar la terminal es algo muy
+ útil para cualquier persona que quiera aprender programación.
+
